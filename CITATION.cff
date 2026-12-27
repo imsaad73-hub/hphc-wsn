@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "HPHC: code and data for provably short hypercube overlays in wireless sensor networks"
+type: software
+version: 1.0.0
+authors:
+  - {family-names: Darwish, given-names: "Ibrahim M.", affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Alhejoj, given-names: "Ali N.", affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Almourish, given-names: "Mohammed Hashem", affiliation: "Isra University, Amman, Jordan; Taiz University, Taiz, Yemen"}
+  - {family-names: Al-Rousan, given-names: Thamer, affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Mamdouh, given-names: Loay, affiliation: "Hurghada University, Hurghada, Egypt"}
+keywords: [wireless sensor networks, hypercube overlay, data aggregation, space-filling curve, fault tolerance, topology control]
